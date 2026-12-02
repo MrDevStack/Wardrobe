@@ -1,4 +1,4 @@
-/* © 2026 @coding.stella. All rights reserved. */
+
 
 const PIECES = [
   {
